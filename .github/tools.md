@@ -163,6 +163,7 @@ Curated list of top AI Tools.
 | ChatSweetie | Free AI Girlfriend Chat | [🔗](https://chatsweetie.ai/) |
 | Mistress.to | Femdom Mistress AI, Image/video/text + call. Uncensored, emotional voice, Real domination. | [🔗](https://mistress.to) |
 | Venice | Private and uncensored conversational AI | [🔗](https://venice.ai/) |
+| unbottled.ai | Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. Free tier, plans from $8. | [🔗](https://unbottled.ai/) |
 | Typer | Free local AI chat for Mac — runs on-device, no account, no cloud, no ads | [🔗](https://typer.space)|
 | [Banana AI](https://bananaai.dev) | All-in-one AI generator for images, videos, music, and chat — multi-provider (Gemini, Replicate, Fal) | Free + Premium |
 
@@ -735,6 +736,7 @@ Curated list of top AI Tools.
 |------ | ------------ | :----------: |
 | AICaller.io | AICaller is a simple-to-use automated bulk calling solution that uses the latest Generative AI technology to trigger phone calls for you and get things done. It can do things like lead qualification, data gathering over phone calls, and much more. It comes with a powerful API, low cost pricing and free trial. | [🔗](https://aicaller.io/?ref=v) |
 | CallForMe | Places real phone calls to US and Canadian businesses for you or your agent (remote MCP, REST and a skill) and returns answers and a transcript. $1 per answered call. | [🔗](https://callforme.tel/?ref=top-ai-tools) |
+| HumanCalls | A real, trained person phones a US or Canadian business for you or your AI agent (remote MCP and REST API) and returns typed answers, a summary, the recording and a transcript. $1 per connected minute. | [🔗](https://humancalls.ai/) |
 
 ## HR
 
