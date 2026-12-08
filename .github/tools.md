@@ -138,6 +138,7 @@ Curated list of top AI Tools.
 | PicYep | Create AI photos, images and short videos from text or reference photos | [🔗](https://picyep.com) |
 | PalaPili | Free AI photo enhancer & image editor: unblur faces, upscale to 4K, edit by text prompts, plus cinematic AI video | [🔗](https://palapili.com) |
 | AI Holiday Portraits | AI Christmas family photos made from separate pictures of each person and pet, with a printable 5 x 7 in card; free watermarked preview, one-time galleries from $9 | [🔗](https://aiholidayportraits.com/) |
+| Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 
 ## Conversational AI
 
@@ -661,6 +662,7 @@ Curated list of top AI Tools.
 | VoxSail | Translate video and audio, create AI dubbing, and review subtitles in a browser; paid plans with one-time starter credits. | [🔗](https://voxsail.com/en/) |
 | SubtitleGenerator | Browser AI subtitle generator: generate, fix, style and export video subtitles. First video up to 10 minutes free, no signup. | [🔗](https://subtitlegenerator.app/) |
 | Voiceshard | Free AI text to speech with realistic and character voices: create and listen with no signup, sign in free to download. | [🔗](https://voiceshard.com/) |
+| Plainsay | MIT-licensed native macOS menu bar dictation app for Apple silicon with on-device WhisperKit & NVIDIA Parakeet TDT v3 speech-to-text and optional BYOK or Cloud LLM polishing | [🔗](https://plainsay.app) |
 
 ## Search Engines & Tools
 
