@@ -420,9 +420,12 @@ Curated list of top AI Tools.
 | Great Work Labs | 31 small task models (moderation, prompt-injection detection, embeddings, rerank, OCR, speech to text) behind one prepaid per-call API, with an MCP server. | [🔗](https://labs.greatwork.company/?ref=top-ai-tools) |
 | Panoply | Independent directory of data tools | [🔗](https://panoply.io/) |
 | PolyDraft | AI website builder that researches, writes and builds a complete site from a business brief | [🔗](https://polydraft.ai/) |
+| Kliv | AI app builder that builds and hosts full-stack web apps from a chat, with database, sign-in, payments and email built in | [🔗](https://kliv.dev/)|
 
 
 ## Gaming, 3D, Motion
+
+- [PoseLoop](https://poseloop.app/trends) - Browser-based short-form AI video studio turning reference photos into vertical 9:16 trend clips with synced audio.
 
 | Tools | Used for | Link |
 |------ | ------------ | :----------: |
