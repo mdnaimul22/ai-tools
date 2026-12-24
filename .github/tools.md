@@ -141,6 +141,7 @@ Curated list of top AI Tools.
 | Kleo AI | Chat-based AI studio for videos (Seedance 2.5, Kling 4.0, Wan 3.0), pictures (Nano Banana Pro), voiceovers and music; shows the credit price before each generation | [🔗](https://kleooai.com/) |
 | ClipReap | Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame layouts (1 free daily video up to 15 min without sign-up; one-time packs from $4.99/60 min) | [🔗](https://freeaiclipper.com/) |
 | Marly Studio | Free browser VOD clipper: paste Twitch, Kick or TikTok VOD links or upload MP4/MKV/MOV, get captioned 9:16 vertical Shorts at up to 60fps (4h/week free, no signup, small watermark on free exports, paid removes it) | [🔗](https://marly.studio/?utm_source=github&utm_medium=referral) |
+| LynxFlow | Curated bilingual directory of 410 AI tools across 20 categories with daily link checks and open JSON API | [🔗](https://www.lynxflow.co/) |
 
 ## Conversational AI
 
@@ -449,6 +450,7 @@ Curated list of top AI Tools.
 | Image3D AI | All-in-one AI 3D platform integrating multiple AI 3D models with image-to-3D generation, AI texturing, retopology, UV unwrapping, and model splitting tools | [🔗](https://www.aiimageto3d.com/) |
 | Summoned Games | Build browser games by describing them to an MCP coding agent; hosting, leaderboards, saves and multiplayer are included | [🔗](https://summoned.games)|
 | 3D-Agent | Paid Blender AI agent and AI 3D model generator: text-to-3D modeling with clean quad topology, AI retopology, UVs, rigging, animation and rendering in your open Blender scene; exports OBJ/FBX/GLB/USDZ/STL | [🔗](https://3d-agent.com/blender-ai)|
+| Forma3D | Turn one or multiple photos of an object into a 3D model and export GLB for Blender or STL for printing. | [🔗](https://phototo3dmodels.com/) |
 
 ## Sales/Marketing
 
@@ -696,6 +698,7 @@ Curated list of top AI Tools.
 | Not Human Search | Search engine for AI agents, indexing 1,100+ tools by agentic readiness | [🔗](https://nothumansearch.ai)|
 | MeetNewAI | Find AI tools by task and compare recurring free API quotas with one-time signup credits | [🔗](https://meetnewai.com/) |
 | [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) | Unofficial API and MCP server for AI agents that returns the AI Overview Google shows for a query, with its cited sources, as JSON | [🔗](https://apify.com/johnvc/Google-AI-Overview-API) |
+| [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube, Amazon and other engines, with a hosted MCP server for AI agents | [🔗](https://www.searchapi.io) |
 
 ## Research Tools
 
